@@ -30,7 +30,8 @@
             "lovers": true
         },
         {
-            "name": "Mecha"
+            "name": "Mecha",
+            "palettes": ["Cool Blue", "PortPriority", "White"]
         },
         {
             "name": "Pirate"

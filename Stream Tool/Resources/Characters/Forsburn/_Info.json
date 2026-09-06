@@ -18,6 +18,12 @@
         {
             "name": "Champion"
         },
+        {
+            "name": "Cyber",
+            "palettes": [
+                "Purple"
+            ]
+        },
 
         {
             "name": "Dalmatian"

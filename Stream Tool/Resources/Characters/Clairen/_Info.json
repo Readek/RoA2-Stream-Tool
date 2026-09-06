@@ -22,6 +22,12 @@
             "name": "Champion"
         },
         {
+            "name": "Cyber",
+            "palettes": [
+                "Purple"
+            ]
+        },
+        {
             "name": "Elf"
         },
         {
@@ -43,7 +49,7 @@
         {
             "name": "Mecha",
             "palettes": [
-                "Yellow"
+                "White", "Yellow"
             ]
         },
         {

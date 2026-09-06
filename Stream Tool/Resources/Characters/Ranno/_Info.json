@@ -50,6 +50,9 @@
             "name": "Luchador"
         },
         {
+            "name": "Mecha"
+        },
+        {
             "name": "Pool Party",
             "palettes": [
                 "Riptide"
