@@ -1,0 +1,68 @@
+{
+    "skinList": [
+        {
+            "name": "Default",
+            "palettes": [
+                "Abyssal", "Black", "Cool Blue", "Mint", "Purple"
+            ]
+        },
+        {
+            "name": "Abyss"
+        },
+        {
+            "name": "Champion"
+        },
+        {
+            "name": "Collie"
+        },
+        {
+            "name": "Dingo"
+        },
+        {
+            "name": "Primal",
+            "palettes": [
+                "White"
+            ]
+        },
+        {
+            "name": "HD",
+            "nonFolder": true
+        }
+    ],
+    "scoreboard": {
+        "neutral": {
+            "x": -25,
+            "y": 85,
+            "scale": 4
+        },
+        "HD": {
+            "x": -70,
+            "y": 40,
+            "scale": 3.5
+        }
+    },
+    "vsScreen": {
+        "neutral": {
+            "x": -600,
+            "y": 100,
+            "scale": 1.31
+        },
+        "HD": {
+            "x": -800,
+            "y": 143,
+            "scale": 1.4
+        }
+    },
+    "gui": {
+        "neutral": {
+            "x": -20,
+            "y": 45,
+            "scale": 5.2
+        },
+        "HD": {
+            "x": -50,
+            "y": 25,
+            "scale": 5
+        }
+    }
+}
