@@ -3,7 +3,7 @@
         {
             "name": "Default",
             "palettes": [
-                "Abyssal", "Black", "Cool Blue", "Mint", "Pink", "Purple", "Spooky", "Summer", "Winterfest"
+                "Abyssal", "Black", "Cool Blue", "Heatwave", "Mint", "Pink", "Purple", "Spooky", "Summer", "Winterfest"
             ]
         },
         {
@@ -39,6 +39,9 @@
             "palettes": [
                 "White"
             ]
+        },
+        {
+            "name": "Low Poly"
         },
         {
             "name": "Opera"

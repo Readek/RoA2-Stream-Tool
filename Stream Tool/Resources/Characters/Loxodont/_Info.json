@@ -55,13 +55,16 @@
             ]
         },
         {
-            "name": "Mammoth",
-            "palettes": [
-                "Purple"
-            ]
+            "name": "Plushie"
         },
         {
             "name": "Pool Party"
+        },
+        {
+            "name": "Primal",
+            "palettes": [
+                "Purple"
+            ]
         },
         {
             "name": "Retro",

@@ -28,6 +28,12 @@
             "name": "Luchador"
         },
         {
+            "name": "Primal",
+            "palettes": [
+                "White"
+            ]
+        },
+        {
             "name": "Retro"
         },
         {

@@ -59,6 +59,12 @@
             ]
         },
         {
+            "name": "Primal",
+            "palettes": [
+                "White"
+            ]
+        },
+        {
             "name": "Retro"
         },
         {

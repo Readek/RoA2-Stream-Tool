@@ -30,7 +30,7 @@
         {
             "name": "Lovers",
             "palettes": [
-                "Yellow"
+                "Streetwave", "Yellow"
             ]
         },
         {
@@ -46,7 +46,10 @@
             ]
         },
         {
-            "name": "Primal"
+            "name": "Primal",
+            "palettes": [
+                "White"
+            ]
         },
         {
             "name": "Retro"

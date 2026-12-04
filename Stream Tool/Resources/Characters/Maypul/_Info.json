@@ -31,6 +31,9 @@
             "name": "Diner"
         },
         {
+            "name": "Low Poly"
+        },
+        {
             "name": "Marten"
         },
         {
@@ -57,7 +60,7 @@
         {
             "name": "Primal",
             "palettes": [
-                "Black", "Orange"
+                "Black", "Orange", "White"
             ]
         },
         {

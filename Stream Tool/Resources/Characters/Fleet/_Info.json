@@ -57,13 +57,7 @@
         {
             "name": "Pool Party",
             "palettes": [
-                "Black", "Pink"
-            ]
-        },
-        {
-            "name": "Princess",
-            "palettes": [
-                "Kickstarter"
+                "Pink"
             ]
         },
         {
@@ -82,7 +76,13 @@
             "name": "Retro"
         },
         {
-            "name": "Sunny"
+            "name": "Sunny",
+            "palettes": [
+                "Black"
+            ]
+        },
+        {
+            "name": "Werefleet"
         },
         {
             "name": "HD",

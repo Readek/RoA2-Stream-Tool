@@ -185,7 +185,7 @@ export class PlayerGame extends Player {
         if (!this.skin.palettes) this.skin.palettes = [];
 
         // add these four since every skin always have them
-        const fullPalettes = ["Default", "Blue", "Red", "Green", ...this.skin.palettes];
+        const fullPalettes = ["Default", "Blue", "Red", "Green", ...this.skin.palettes, "Gold"];
 
         // add an entry for every palette
         for (let i = 0; i < fullPalettes.length; i++) {
@@ -237,7 +237,7 @@ export class PlayerGame extends Player {
             const currentSkin = this.skin.name;
 
             // to properly sync
-            const fullPalettes = ["Default", "Blue", "Red", "Green", ...this.skin.palettes];
+            const fullPalettes = ["Default", "Blue", "Red", "Green", ...this.skin.palettes, "Gold"];
     
             // add them images to each entry
             for (let i = 0; i < this.palImgs.length; i++) {
